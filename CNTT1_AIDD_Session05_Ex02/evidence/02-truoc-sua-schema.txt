@@ -1,0 +1,58 @@
+[
+  [Object: null prototype] {
+    cid: 0,
+    name: 'id',
+    type: 'INTEGER',
+    notnull: 0,
+    dflt_value: null,
+    pk: 1
+  },
+  [Object: null prototype] {
+    cid: 1,
+    name: 'room_id',
+    type: 'INTEGER',
+    notnull: 1,
+    dflt_value: null,
+    pk: 0
+  },
+  [Object: null prototype] {
+    cid: 2,
+    name: 'owner',
+    type: 'TEXT',
+    notnull: 1,
+    dflt_value: null,
+    pk: 0
+  },
+  [Object: null prototype] {
+    cid: 3,
+    name: 'title',
+    type: 'TEXT',
+    notnull: 1,
+    dflt_value: null,
+    pk: 0
+  },
+  [Object: null prototype] {
+    cid: 4,
+    name: 'date',
+    type: 'TEXT',
+    notnull: 1,
+    dflt_value: null,
+    pk: 0
+  },
+  [Object: null prototype] {
+    cid: 5,
+    name: 'start_time',
+    type: 'TEXT',
+    notnull: 1,
+    dflt_value: null,
+    pk: 0
+  },
+  [Object: null prototype] {
+    cid: 6,
+    name: 'end_time',
+    type: 'TEXT',
+    notnull: 1,
+    dflt_value: null,
+    pk: 0
+  }
+]
