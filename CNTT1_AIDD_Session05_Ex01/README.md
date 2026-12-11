@@ -27,8 +27,8 @@ Quyết định 1 trong tài liệu gồm cả ngày và giờ, nên bảng tác
 
 Computed style ghi nhận bằng DevTools/trình duyệt:
 
-- Trước sửa: `background-color: rgb(29, 78, 216)`, `border-radius: 2px`.
-- Sau sửa: `background-color: rgb(179, 18, 27)` = `#b3121b`, `border-radius: 8px`.
+- Trước sửa, nút “Hủy”: `background-color: rgb(29, 78, 216)` = `#1d4ed8`, `border-radius: 2px`.
+- Sau sửa, nút “Chắc chắn hủy” (nút hành động chính): `background-color: rgb(179, 18, 27)` = `#b3121b`, `border-radius: 8px`. Nút “Hủy lịch” và “Giữ lại” dùng kiểu phụ, cũng bo góc 8px.
 
 ## 3. Lời giao agent
 

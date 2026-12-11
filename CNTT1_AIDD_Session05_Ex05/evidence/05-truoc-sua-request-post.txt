@@ -1,0 +1,9 @@
+Bấm "Đặt phòng này" ở thẻ Phòng Điều Hành (mockup id 4)
+Form hiển thị "Phòng Sen" nhưng request gửi roomId = "4":
+
+{"roomId":"4","owner":"Nam","title":"Test phòng điều hành","date":"2026-12-16","startTime":"09:00","endTime":"10:00"}
+
+Kết quả: HTTP 500, response rỗng; server log:
+Error: FOREIGN KEY constraint failed
+    at Server.<anonymous> (file:///.../server/index.js:50:118)
+Node.js v24.22.2

@@ -1,0 +1,8 @@
+Dữ liệu mockup bị đưa vào code trước khi sửa:
+
+- Rooms.jsx hardcode 6 phòng: Phòng Họp Sao Mai, Phòng Hội Thảo Titan, Phòng Sáng Tạo, Phòng Điều Hành, Phòng Họp Nhanh, Phòng Tập Huấn.
+- Mỗi phòng có id 1..6, capacity, today (số lịch hôm nay) và URL ảnh googleusercontent.
+- main.jsx hardcode user box: "Nguyễn Minh Anh · Quản lý vận hành" + avatar.
+- GET /api/rooms thật chỉ trả 3 phòng: Phòng Sen (6), Phòng Trúc (10), Phòng Mai (20).
+
+Hậu quả: bấm "Đặt phòng này" ở Phòng Điều Hành (id 4) → form gửi roomId 4 → server POST /api/bookings ném FOREIGN KEY constraint failed và dừng.

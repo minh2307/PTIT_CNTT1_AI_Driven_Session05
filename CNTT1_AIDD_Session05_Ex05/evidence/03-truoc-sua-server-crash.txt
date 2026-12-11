@@ -1,0 +1,18 @@
+
+> server
+> node server/index.js
+
+API: http://localhost:5191
+file:///home/nguyen-son-minh/Downloads/AI-Driven/ss05/CNTT1_AIDD_Session05_Ex05/app/server/index.js:50
+    db.prepare('INSERT INTO bookings (room_id, owner, title, date, start_time, end_time) VALUES (?, ?, ?, ?, ?, ?)').run(
+                                                                                                                     ^
+
+Error: FOREIGN KEY constraint failed
+    at Server.<anonymous> (file:///home/nguyen-son-minh/Downloads/AI-Driven/ss05/CNTT1_AIDD_Session05_Ex05/app/server/index.js:50:118)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  code: 'ERR_SQLITE_ERROR',
+  errcode: 787,
+  errstr: 'constraint failed'
+}
+
+Node.js v24.22.2
